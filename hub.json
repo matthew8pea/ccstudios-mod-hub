@@ -1,0 +1,73 @@
+{
+  "title": "CCStudios Mod Hub",
+  "tagline": "",
+  "mods": {
+    "HumanAbilities": {
+      "type": "Script",
+      "description": "Right-click any human to toggle abilities.",
+      "about": "Adds ability toggles and actions to the right-click menu of any human, vanilla ones included. Click an ability again to turn it off.",
+      "tags": ["people-playground", "script", "human", "right-click"],
+      "features": [
+        "Invincible: damage is healed straight back, severed limbs stay severed",
+        "Fireproof: still catches fire but takes no damage; No Burning: can't catch fire",
+        "Always Awake, No Pain, No Drowning, Suffocate",
+        "No Gravity and Heavy (5x)",
+        "Revive: brings back the dead, wounds, burns, acid and rot fade gradually",
+        "Reanimate: brings back the dead and fixes bones, skin and rot stay (works on skeletons)",
+        "Knock Out, Wake, Kill, Implode, Zombify",
+        "Keybinds in Settings > Controls > Modded Keys for Knock Out, Wake, Kill, Revive, Reanimate, Implode, Zombify (unbound by default)"
+      ]
+    },
+    "HumanAdder": {
+      "type": "Script",
+      "description": "Add your own humans. Type a name, edit the pictures, no coding.",
+      "about": "Make custom humans without writing code. Each HumanXX.cs file is a slot: give it a name and edit its pictures.",
+      "tags": ["people-playground", "script", "custom-human", "pixel-art"],
+      "images": [
+        { "label": "Icon", "src": "mods/HumanAdder/thumbnail.png" },
+        { "label": "Sheet layout", "src": "covers/human-adder-sheet.png" }
+      ],
+      "features": [
+        "15 standard slots and 3 HD slots (double resolution, 36 x 158 pixel sheets)",
+        "Human01 is a green example you can change or turn off",
+        "Sheet layout guides and fresh vanilla copies included"
+      ],
+      "usage": [
+        "Open a HumanXX.cs that has an empty name in Notepad",
+        "Type a name between the quotes, then save",
+        "Edit skin.png in the matching humans/humanXX folder",
+        "Reload mods in the game and find it in the Entities menu"
+      ]
+    },
+    "Minotaur": {
+      "type": "Script",
+      "description": "A bigger, tougher, horned human that can charge.",
+      "about": "A heavy bull-headed fighter with knife-sharp horns. Find it in the Entities menu and right-click to charge.",
+      "tags": ["people-playground", "script", "custom-human", "entity"],
+      "images": [
+        { "label": "Portrait", "src": "mods/Minotaur/thumbnail.png" },
+        { "label": "Full body", "src": "covers/minotaur-full.png" }
+      ],
+      "features": [
+        "Charge: short head-down windup, then a rush that rams",
+        "Rage: speeds up the charge when badly hurt",
+        "Charge cooldown",
+        "Heavier, bulkier body with hooves and a tail",
+        "Custom HD sprites for skin, flesh and bone"
+      ]
+    },
+    "NameTags": {
+      "type": "Script",
+      "description": "Humans get a name floating above their head.",
+      "about": "Every human you spawn gets a random name floating above their head. Androids draw from their own name list.",
+      "tags": ["people-playground", "script", "human", "quality-of-life"],
+      "features": [
+        "Change name: type a new name",
+        "Death notices: a red notice pops up when someone dies, wording depends on how",
+        "Name tags: always visible or detail view only",
+        "Remove name tag",
+        "Tag setting is saved between sessions"
+      ]
+    }
+  }
+}

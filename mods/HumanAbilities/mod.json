@@ -1,0 +1,17 @@
+{
+  "Name": "Human Abilities",
+  "Author": "Cousin Crew Studios",
+  "Description": "Right-click any human to toggle abilities: Invincible, Fireproof, Always Awake, No Gravity, Heavy, Revive, Reanimate, Knock Out, Wake, Kill, Implode, Zombify, No Pain, No Drowning, Suffocate, No Burning.",
+  "ModVersion": "1.4.0",
+  "GameVersion": "1.27.1",
+  "ThumbnailPath": "thumbnail.png",
+  "EntryPoint": "Mod.Mod",
+  "Tags": [],
+  "Scripts": [
+    "HumanAbilities.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}

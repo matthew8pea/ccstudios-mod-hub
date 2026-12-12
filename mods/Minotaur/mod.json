@@ -1,0 +1,17 @@
+{
+  "Name": "Minotaur",
+  "Author": "Cousin Crew Studios",
+  "Description": "Adds a Minotaur: a bigger, tougher, horned human that can charge.",
+  "ModVersion": "1.0.0",
+  "GameVersion": "1.27.1",
+  "ThumbnailPath": "thumbnail.png",
+  "EntryPoint": "Minotaur.Mod",
+  "Tags": [],
+  "Scripts": [
+    "Minotaur.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}

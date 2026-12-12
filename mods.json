@@ -1,0 +1,295 @@
+{
+  "generated": 1797085563926,
+  "site": {
+    "title": "CCStudios Mod Hub",
+    "tagline": ""
+  },
+  "mods": [
+    {
+      "slug": "human-abilities",
+      "title": "Human Abilities",
+      "description": "Right-click any human to toggle abilities.",
+      "folder": "HumanAbilities",
+      "about": "Adds ability toggles and actions to the right-click menu of any human, vanilla ones included. Click an ability again to turn it off.",
+      "type": "Script",
+      "lang": "C#",
+      "version": "1.4.0",
+      "gameVersion": "1.27.1",
+      "author": "Cousin Crew Studios",
+      "status": "Released",
+      "thumbnail": "mods/HumanAbilities/thumbnail.png",
+      "images": [
+        {
+          "label": "Icon",
+          "src": "mods/HumanAbilities/thumbnail.png"
+        }
+      ],
+      "tags": [
+        "people-playground",
+        "script",
+        "human",
+        "right-click"
+      ],
+      "features": [
+        "Invincible: damage is healed straight back, severed limbs stay severed",
+        "Fireproof: still catches fire but takes no damage; No Burning: can't catch fire",
+        "Always Awake, No Pain, No Drowning, Suffocate",
+        "No Gravity and Heavy (5x)",
+        "Revive: brings back the dead, wounds, burns, acid and rot fade gradually",
+        "Reanimate: brings back the dead and fixes bones, skin and rot stay (works on skeletons)",
+        "Knock Out, Wake, Kill, Implode, Zombify",
+        "Keybinds in Settings > Controls > Modded Keys for Knock Out, Wake, Kill, Revive, Reanimate, Implode, Zombify (unbound by default)"
+      ],
+      "usage": null,
+      "files": [
+        [
+          "f",
+          "HumanAbilities.cs"
+        ],
+        [
+          "f",
+          "mod.json"
+        ],
+        [
+          "f",
+          "README.txt"
+        ],
+        [
+          "f",
+          "thumbnail.png"
+        ]
+      ],
+      "download": "downloads/HumanAbilities.zip",
+      "downloadSize": 9295,
+      "order": null,
+      "added": 0,
+      "updated": 1797085249524,
+      "released": 1797085249524
+    },
+    {
+      "slug": "name-tags",
+      "title": "Name Tags",
+      "description": "Humans get a name floating above their head.",
+      "folder": "NameTags",
+      "about": "Every human you spawn gets a random name floating above their head. Androids draw from their own name list.",
+      "type": "Script",
+      "lang": "C#",
+      "version": "1.2.0",
+      "gameVersion": "1.27.1",
+      "author": "Cousin Crew Studios",
+      "status": "Released",
+      "thumbnail": "mods/NameTags/thumbnail.png",
+      "images": [
+        {
+          "label": "Icon",
+          "src": "mods/NameTags/thumbnail.png"
+        }
+      ],
+      "tags": [
+        "people-playground",
+        "script",
+        "human",
+        "quality-of-life"
+      ],
+      "features": [
+        "Change name: type a new name",
+        "Death notices: a red notice pops up when someone dies, wording depends on how",
+        "Name tags: always visible or detail view only",
+        "Remove name tag",
+        "Tag setting is saved between sessions"
+      ],
+      "usage": null,
+      "files": [
+        [
+          "f",
+          "mod.json"
+        ],
+        [
+          "f",
+          "NameTags.cs"
+        ],
+        [
+          "f",
+          "README.txt"
+        ],
+        [
+          "f",
+          "thumbnail.png"
+        ]
+      ],
+      "download": "downloads/NameTags.zip",
+      "downloadSize": 12002,
+      "order": null,
+      "added": 0,
+      "updated": 1797085249486,
+      "released": 1797085249486
+    },
+    {
+      "slug": "human-adder",
+      "title": "Human Adder",
+      "description": "Add your own humans. Type a name, edit the pictures, no coding.",
+      "folder": "HumanAdder",
+      "about": "Make custom humans without writing code. Each HumanXX.cs file is a slot: give it a name and edit its pictures.",
+      "type": "Script",
+      "lang": "C#",
+      "version": "2.1.0",
+      "gameVersion": "1.27.1",
+      "author": "Cousin Crew Studios",
+      "status": "Released",
+      "thumbnail": "mods/HumanAdder/thumbnail.png",
+      "images": [
+        {
+          "label": "Icon",
+          "src": "mods/HumanAdder/thumbnail.png"
+        },
+        {
+          "label": "Sheet layout",
+          "src": "covers/human-adder-sheet.png"
+        }
+      ],
+      "tags": [
+        "people-playground",
+        "script",
+        "custom-human",
+        "pixel-art"
+      ],
+      "features": [
+        "15 standard slots and 3 HD slots (double resolution, 36 x 158 pixel sheets)",
+        "Human01 is a green example you can change or turn off",
+        "Sheet layout guides and fresh vanilla copies included"
+      ],
+      "usage": [
+        "Open a HumanXX.cs that has an empty name in Notepad",
+        "Type a name between the quotes, then save",
+        "Edit skin.png in the matching humans/humanXX folder",
+        "Reload mods in the game and find it in the Entities menu"
+      ],
+      "files": [
+        [
+          "d",
+          "humans"
+        ],
+        [
+          "f",
+          "Human01.cs ... Human15.cs"
+        ],
+        [
+          "f",
+          "HumanAdder.cs"
+        ],
+        [
+          "f",
+          "HumanHD01.cs ... HumanHD03.cs"
+        ],
+        [
+          "f",
+          "mod.json"
+        ],
+        [
+          "f",
+          "README.txt"
+        ],
+        [
+          "f",
+          "thumbnail.png"
+        ]
+      ],
+      "download": "downloads/HumanAdder.zip",
+      "downloadSize": 194123,
+      "order": null,
+      "added": 0,
+      "updated": 1797085249446,
+      "released": 1797085249446
+    },
+    {
+      "slug": "minotaur",
+      "title": "Minotaur",
+      "description": "A bigger, tougher, horned human that can charge.",
+      "folder": "Minotaur",
+      "about": "A heavy bull-headed fighter with knife-sharp horns. Find it in the Entities menu and right-click to charge.",
+      "type": "Script",
+      "lang": "C#",
+      "version": "1.0.0",
+      "gameVersion": "1.27.1",
+      "author": "Cousin Crew Studios",
+      "status": "Released",
+      "thumbnail": "mods/Minotaur/thumbnail.png",
+      "images": [
+        {
+          "label": "Portrait",
+          "src": "mods/Minotaur/thumbnail.png"
+        },
+        {
+          "label": "Full body",
+          "src": "covers/minotaur-full.png"
+        }
+      ],
+      "tags": [
+        "people-playground",
+        "script",
+        "custom-human",
+        "entity"
+      ],
+      "features": [
+        "Charge: short head-down windup, then a rush that rams",
+        "Rage: speeds up the charge when badly hurt",
+        "Charge cooldown",
+        "Heavier, bulkier body with hooves and a tail",
+        "Custom HD sprites for skin, flesh and bone"
+      ],
+      "usage": null,
+      "files": [
+        [
+          "f",
+          "bone.png"
+        ],
+        [
+          "f",
+          "ear.png"
+        ],
+        [
+          "f",
+          "flesh.png"
+        ],
+        [
+          "f",
+          "horns.png"
+        ],
+        [
+          "f",
+          "minotaur_hd_preview.png"
+        ],
+        [
+          "f",
+          "Minotaur.cs"
+        ],
+        [
+          "f",
+          "mod.json"
+        ],
+        [
+          "f",
+          "skin.png"
+        ],
+        [
+          "f",
+          "snout.png"
+        ],
+        [
+          "f",
+          "tail.png"
+        ],
+        [
+          "f",
+          "thumbnail.png"
+        ]
+      ],
+      "download": "downloads/Minotaur.zip",
+      "downloadSize": 32263,
+      "order": null,
+      "added": 0,
+      "updated": 1797085248546,
+      "released": 1797085248546
+    }
+  ]
+}

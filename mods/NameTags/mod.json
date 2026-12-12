@@ -1,0 +1,17 @@
+{
+  "Name": "Name Tags",
+  "Author": "Cousin Crew Studios",
+  "Description": "Humans you spawn get a name floating above their head. Right-click: change name, death notices, always-visible or detail-view-only tags, remove tag.",
+  "ModVersion": "1.2.0",
+  "GameVersion": "1.27.1",
+  "ThumbnailPath": "thumbnail.png",
+  "EntryPoint": "CousinNameTags.Mod",
+  "Tags": [],
+  "Scripts": [
+    "NameTags.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}
