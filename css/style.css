@@ -68,3 +68,12 @@ svg.i{width:16px;height:16px;fill:currentColor;vertical-align:text-bottom;flex:n
 .shot{background:#10151d;line-height:0;text-align:center}.shot img,.thumb img{image-rendering:pixelated}.shot img{max-width:100%;max-height:420px;display:inline-block;object-fit:contain}
 footer{border-top:1px solid var(--line);color:var(--mute);text-align:center;padding:30px;font-size:12px}
 @media(max-width:860px){.cols{grid-template-columns:1fr}.item{flex-direction:column}.readme{padding:18px}}
+.badge{font-size:12px;border-radius:999px;padding:0 8px;margin-left:8px;font-weight:600;vertical-align:middle;border:1px solid}
+.badge.new{color:#3fb950;border-color:#2ea04366;background:#2ea0431a}.badge.upd{color:var(--link);border-color:#388bfd66;background:#388bfd1a}
+button.topic{border:0;font:inherit;font-size:12px;line-height:22px;cursor:pointer}button.topic:hover{background:#388bfd33}
+.file a{color:var(--text)}.file a:hover{color:var(--link)}
+summary.hd{cursor:pointer;list-style:none}summary.hd::-webkit-details-marker{display:none}details.box[open] summary.hd{border-bottom:1px solid var(--line)}details.box:not([open]) summary.hd{border-bottom:0}
+pre.raw{padding:16px;overflow:auto;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:var(--text);max-height:420px}
+.meta.det{flex-direction:column;align-items:flex-start;gap:4px}.meta.det b{color:var(--text)}
+.sz{color:var(--mute);font-size:12px;margin-left:auto}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}

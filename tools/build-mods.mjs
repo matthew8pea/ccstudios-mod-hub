@@ -46,14 +46,13 @@ function walk(dir, rel = '') {
   return out;
 }
 
-function zipFolder(dir, top, outFile) {
+function zipFiles(entries, outFile) {
   const parts = [], central = [];
   let offset = 0, newest = 0, count = 0;
-  for (const rel of walk(dir)) {
-    const full = path.join(dir, ...rel.split('/'));
+  for (const { full, name: zname } of entries) {
     const data = fs.readFileSync(full), st = fs.statSync(full);
     newest = Math.max(newest, st.mtimeMs);
-    const name = Buffer.from(top + '/' + rel, 'utf8');
+    const name = Buffer.from(zname, 'utf8');
     const comp = zlib.deflateRawSync(data), crc = crc32(data), d = new Date(st.mtimeMs);
     const time = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
     const date = (Math.max(d.getFullYear(), 1980) - 1980 << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
@@ -74,6 +73,15 @@ function zipFolder(dir, top, outFile) {
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, Buffer.concat([...parts, cd, end]));
   return { size: fs.statSync(outFile).size, newest };
+}
+const folderEntries = (dir, top) => walk(dir).map((rel) => ({ full: path.join(dir, ...rel.split('/')), name: top + '/' + rel }));
+const zipFolder = (dir, top, outFile) => zipFiles(folderEntries(dir, top), outFile);
+
+function readReadme(dir) {
+  for (const n of ['README.txt', 'README.md', 'readme.txt', 'readme.md']) {
+    try { return fs.readFileSync(path.join(dir, n), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim().slice(0, 8000); } catch { /* next */ }
+  }
+  return '';
 }
 
 /** Top-level files of a mod for the page; runs like Human01.cs ... Human15.cs collapse into one line. */
@@ -146,6 +154,7 @@ function build() {
       features: Array.isArray(o.features) ? o.features : [],
       usage: Array.isArray(o.usage) ? o.usage : null,
       files: listFiles(dir),
+      readme: readReadme(dir),
       download: zip ? zipRel : null, downloadSize: zip ? zip.size : 0,
       order: typeof o.order === 'number' ? o.order : null,
       added, updated,
@@ -155,7 +164,17 @@ function build() {
   }
   mods.sort((a, b) => (a.order ?? 1e9) - (b.order ?? 1e9) || b.updated - a.updated);
   const site = { title: config.title || 'CCStudios Mod Hub', tagline: config.tagline || '' };
-  fs.writeFileSync(OUT, JSON.stringify({ generated: now, site, mods }, null, 2) + '\n');
+  // One zip with every released mod, so everything can be installed in one go (extract into People Playground/Mods/).
+  let bundle = null;
+  const released = mods.filter((m) => m.status === 'Released' && m.download);
+  if (released.length > 1) {
+    try {
+      const z = zipFiles(released.flatMap((m) => folderEntries(path.join(MODS_DIR, m.folder), m.folder)), path.join(DL_DIR, 'all-mods.zip'));
+      bundle = { file: urlPath('downloads', 'all-mods.zip'), size: z.size, count: released.length };
+      console.log(`  + all-mods.zip (${released.length} mods, ${Math.round(z.size / 1024)} KB)`);
+    } catch (e) { warnings.push(`could not make all-mods.zip (${e.message})`); }
+  }
+  fs.writeFileSync(OUT, JSON.stringify({ generated: now, site, bundle, mods }, null, 2) + '\n');
   for (const w of warnings) console.warn('  ! ' + w);
   console.log(`mods.json: ${mods.length} mod${mods.length === 1 ? '' : 's'}`);
 }

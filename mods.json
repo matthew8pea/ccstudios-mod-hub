@@ -1,8 +1,13 @@
 {
-  "generated": 1797085563926,
+  "generated": 1797088936695,
   "site": {
     "title": "CCStudios Mod Hub",
     "tagline": ""
+  },
+  "bundle": {
+    "file": "downloads/all-mods.zip",
+    "size": 247617,
+    "count": 4
   },
   "mods": [
     {
@@ -59,12 +64,13 @@
           "thumbnail.png"
         ]
       ],
+      "readme": "HUMAN ABILITIES\n===============\nInstall: put this folder in  People Playground/Mods/  (so you have Mods/HumanAbilities/mod.json)\nApprove the mod in-game when asked.\n\nUse: right-click any human (even vanilla ones). Under the separator line at the bottom\nof the mod buttons you get:\n  Invincible   - damage is healed straight back (Life Serum for humans, direct heal for\n                 androids). Severed limbs stay severed.\n  Fireproof    - still catches fire, but takes no damage and doesn't char\n  Always Awake - never passes out, no pain/shock, never suffocates\n  No Gravity   - floats\n  Heavy        - 5x heavier\n  Revive       - like a Life Syringe: brings back the dead, then wounds, burns, acid and rot\n                 fade away gradually\n  Reanimate    - brings back the dead and fixes bones; skin, rot and wounds stay as they are\n                 and rot stops (works on full skeletons too)\n  Knock Out    - passes out instantly and goes limp\n  Wake         - wakes up\n  Kill         - stops the heart and drains the blood (turns off Invincible / Always Awake)\n  Implode      - health to zero, every joint gives way (turns off Invincible / Always Awake)\n  Zombify      - brings the dead back as a zombie\n  No Pain      - no pain, no shock\n  No Drowning  - never runs out of oxygen\n  Suffocate    - oxygen stays at zero, pain maxed out\n  No Burning   - can't catch fire at all (Fireproof still burns, just takes no damage)\nClick again to turn an ability off.\n\nKeybinds (Settings > Controls > Modded Keys, unbound by default): Knock Out, Wake, Kill,\nRevive, Reanimate, Implode, Zombify. They act on every selected human.",
       "download": "downloads/HumanAbilities.zip",
       "downloadSize": 9295,
       "order": null,
       "added": 0,
-      "updated": 1797085249524,
-      "released": 1797085249524
+      "updated": 1797088897305,
+      "released": 1797088897305
     },
     {
       "slug": "name-tags",
@@ -117,12 +123,13 @@
           "thumbnail.png"
         ]
       ],
+      "readme": "NAME TAGS\n=========\nInstall: put this folder in  People Playground/Mods/  (so you have Mods/NameTags/mod.json)\nApprove the mod in-game when asked.\n\nEvery human you spawn gets a random name floating above their head.\nAndroids draw from their own name list.\n\nRight-click a human:\n  Change name           - type a new name\n  Death notices         - turn the death message for this person on or off\n  Name tags             - switch between always visible and only in detail view\n  Remove name tag       - take the tag off this person\n\nWhen someone dies, a red notice pops up. The wording depends on how they went.\nThe tag setting is saved in  Mods/local-interloper-name-tags-config.json",
       "download": "downloads/NameTags.zip",
       "downloadSize": 12002,
       "order": null,
       "added": 0,
-      "updated": 1797085249486,
-      "released": 1797085249486
+      "updated": 1797088897261,
+      "released": 1797088897261
     },
     {
       "slug": "human-adder",
@@ -194,12 +201,13 @@
           "thumbnail.png"
         ]
       ],
+      "readme": "HUMAN ADDER - HOW TO USE\n========================\nINSTALL: put this whole folder in  People Playground/Mods/\nOpen the game, approve the mod when it asks.\n\nMAKE A HUMAN:\n 1. Open Human02.cs (any HumanXX.cs that has an empty name) in Notepad.\n 2. Type a name between the quotes:   string name = \"Bob\";\n 3. Save.\n 4. Open the folder  humans/human02  and edit skin.png\n    (use any pixel art program, see humans/SHEET_LAYOUT.png for where body parts go).\n 5. Reload mods in the game. \"Bob\" is in the Entities menu.\n\nThe number in the file name matches the number in the picture folder:\n  Human02.cs  <->  humans/human02/\nHuman01 is a green example you can change or turn off (empty its name).\nMade a mess of a sheet? Fresh copies are in humans/_vanilla_originals.\n\nHD HUMANS (double resolution)\n  HumanHD01.cs / HumanHD02.cs / HumanHD03.cs  <->  humans/hd01, hd02, hd03\n  Same steps as above, but the pictures are 36 x 158 pixels (twice the detail).\n  Keep them exactly that size. Layout: humans/SHEET_LAYOUT_HD.png\n  Fresh copies: humans/_vanilla_originals_HD",
       "download": "downloads/HumanAdder.zip",
       "downloadSize": 194123,
       "order": null,
       "added": 0,
-      "updated": 1797085249446,
-      "released": 1797085249446
+      "updated": 1797088897217,
+      "released": 1797088897217
     },
     {
       "slug": "minotaur",
@@ -284,12 +292,13 @@
           "thumbnail.png"
         ]
       ],
+      "readme": "",
       "download": "downloads/Minotaur.zip",
       "downloadSize": 32263,
       "order": null,
       "added": 0,
-      "updated": 1797085248546,
-      "released": 1797085248546
+      "updated": 1797088896288,
+      "released": 1797088896288
     }
   ]
 }
